@@ -21,5 +21,5 @@ label { display: block; font-size: 14px; font-weight: 600; margin-bottom: 6px; }
 .layout { display: grid; grid-template-columns: 380px 1fr; gap: 20px; }
 @media (max-width: 980px) { .layout { grid-template-columns: 1fr; } }
 .preview-wrap { display: flex; flex-wrap: wrap; gap: 14px; }
-.slide { width: 280px; aspect-ratio: 1 / 1; border-radius: 16px; padding: 20px; color: white; display: flex; flex-direction: column; justify-content: space-between; box-shadow: 0 8px 24px rgba(2,6,23,.14); }
+.slide { width: 280px; aspect-ratio: var(--slide-ratio, 1 / 1); border-radius: 16px; padding: 20px; color: white; display: flex; flex-direction: column; justify-content: space-between; box-shadow: 0 8px 24px rgba(2,6,23,.14); }
 .small { font-size: 12px; opacity: .85; }

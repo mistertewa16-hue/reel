@@ -4,6 +4,7 @@ A simple SaaS-like tool (no auth/payment) that lets users:
 - pick a beautiful template,
 - write content,
 - choose number of slides,
+- choose export format (square, portrait, landscape),
 - preview slides,
 - download all slides as a ZIP.
 
